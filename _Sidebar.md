@@ -20,4 +20,15 @@
 
 ## Variable
 
+* _INSTANCE
+
 ## Method
+
+* _DATE()
+* _SIZEOF()
+* Math
+  * _ADD()
+  * _SUB()
+  * _MUL()
+  * _DIV()
+  * _ROUND()
