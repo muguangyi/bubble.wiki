@@ -24,11 +24,11 @@
 
 ## Method
 
-* _DATE()
-* _SIZEOF()
+* _DATE(format)
+* _SIZEOF(file)
 * Math
-  * _ADD()
-  * _SUB()
-  * _MUL()
-  * _DIV()
-  * _ROUND()
+  * _ADD(a, b, ...)
+  * _SUB(a, b, ...)
+  * _MUL(a, b, ...)
+  * _DIV(a, b, ...)
+  * _ROUND(x)
